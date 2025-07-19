@@ -1,0 +1,128 @@
+
+# handled missing values in Albumin-Globulin ratio
+
+# trained Logistic Regression baseline model
+
+# plotted feature importance SHAP summary plot
+
+# scaled bio-marker features using StandardScaler
+
+# trained Random Forest classifier and evaluated ROC AUC
+
+# loaded Indian Liver Patient Dataset from CSV
+
+# applied SMOTE oversampling for target class imbalance
+
+# trained XGBoost model with hyperparameter tuning
+
+# handled missing values in Albumin-Globulin ratio
+
+# trained Logistic Regression baseline model
+
+# plotted feature importance SHAP summary plot
+
+# scaled bio-marker features using StandardScaler
+
+# trained Random Forest classifier and evaluated ROC AUC
+
+# loaded Indian Liver Patient Dataset from CSV
+
+# applied SMOTE oversampling for target class imbalance
+
+# trained XGBoost model with hyperparameter tuning
+
+# handled missing values in Albumin-Globulin ratio
+
+# trained Logistic Regression baseline model
+
+# plotted feature importance SHAP summary plot
+
+# scaled bio-marker features using StandardScaler
+
+# trained Random Forest classifier and evaluated ROC AUC
+
+# loaded Indian Liver Patient Dataset from CSV
+
+# applied SMOTE oversampling for target class imbalance
+
+# trained XGBoost model with hyperparameter tuning
+
+# handled missing values in Albumin-Globulin ratio
+
+# trained Logistic Regression baseline model
+
+# plotted feature importance SHAP summary plot
+
+# scaled bio-marker features using StandardScaler
+
+# trained Random Forest classifier and evaluated ROC AUC
+
+# loaded Indian Liver Patient Dataset from CSV
+
+# applied SMOTE oversampling for target class imbalance
+
+# trained XGBoost model with hyperparameter tuning
+
+# handled missing values in Albumin-Globulin ratio
+
+# trained Logistic Regression baseline model
+
+# plotted feature importance SHAP summary plot
+
+# scaled bio-marker features using StandardScaler
+
+# trained Random Forest classifier and evaluated ROC AUC
+
+# loaded Indian Liver Patient Dataset from CSV
+
+# applied SMOTE oversampling for target class imbalance
+
+# trained XGBoost model with hyperparameter tuning
+
+# handled missing values in Albumin-Globulin ratio
+
+# trained Logistic Regression baseline model
+
+# plotted feature importance SHAP summary plot
+
+# scaled bio-marker features using StandardScaler
+
+# trained Random Forest classifier and evaluated ROC AUC
+
+# loaded Indian Liver Patient Dataset from CSV
+
+# applied SMOTE oversampling for target class imbalance
+
+# trained XGBoost model with hyperparameter tuning
+
+# handled missing values in Albumin-Globulin ratio
+
+# trained Logistic Regression baseline model
+
+# plotted feature importance SHAP summary plot
+
+# scaled bio-marker features using StandardScaler
+
+# trained Random Forest classifier and evaluated ROC AUC
+
+# loaded Indian Liver Patient Dataset from CSV
+
+# applied SMOTE oversampling for target class imbalance
+
+# trained XGBoost model with hyperparameter tuning
+
+# handled missing values in Albumin-Globulin ratio
+
+# trained Logistic Regression baseline model
+
+# plotted feature importance SHAP summary plot
+
+# scaled bio-marker features using StandardScaler
+
+# trained Random Forest classifier and evaluated ROC AUC
+
+# loaded Indian Liver Patient Dataset from CSV
+
+# applied SMOTE oversampling for target class imbalance
+
+# trained XGBoost model with hyperparameter tuning
