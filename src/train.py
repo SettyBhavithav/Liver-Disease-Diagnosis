@@ -126,3 +126,5 @@
 # applied SMOTE oversampling for target class imbalance
 
 # trained XGBoost model with hyperparameter tuning
+
+# loaded Indian Liver Patient Dataset from CSV file
