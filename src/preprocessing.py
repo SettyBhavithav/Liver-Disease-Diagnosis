@@ -128,3 +128,5 @@
 # trained Random Forest classifier and evaluated ROC AUC
 
 # created project directory for liver disease diagnostic pipeline
+
+# filled missing values in Albumin-Globulin ratio using median
