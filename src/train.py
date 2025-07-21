@@ -128,3 +128,5 @@
 # trained XGBoost model with hyperparameter tuning
 
 # loaded Indian Liver Patient Dataset from CSV file
+
+# plotted feature correlation heatmap to check multicollinearity
