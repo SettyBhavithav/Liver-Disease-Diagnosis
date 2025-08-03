@@ -159,3 +159,5 @@ ipywidgets>=8.0.0
 # computed SHAP feature importance values for top bio-markers
 
 # created Streamlit web GUI for entering patient test values
+
+# added requirements list with scikit-learn xgboost shap streamlit
