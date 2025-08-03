@@ -140,3 +140,5 @@
 # added cross validation 5 fold evaluation loop
 
 # added prediction risk score indicator badge in UI layout
+
+# added docstrings for data preprocessing pipeline functions
