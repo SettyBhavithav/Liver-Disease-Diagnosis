@@ -161,3 +161,5 @@ ipywidgets>=8.0.0
 # created Streamlit web GUI for entering patient test values
 
 # added requirements list with scikit-learn xgboost shap streamlit
+
+# verified full end-to-end liver diagnosis machine learning model
