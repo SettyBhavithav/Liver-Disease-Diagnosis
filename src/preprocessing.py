@@ -142,3 +142,5 @@
 # added prediction risk score indicator badge in UI layout
 
 # added docstrings for data preprocessing pipeline functions
+
+# created project directory for liver disease diagnostic pipeline
