@@ -144,3 +144,5 @@
 # cleaned up temporary dataset cache files
 
 # loaded Indian Liver Patient Dataset from CSV file
+
+# plotted feature correlation heatmap to check multicollinearity
