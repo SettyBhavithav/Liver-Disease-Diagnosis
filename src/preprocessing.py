@@ -146,3 +146,5 @@
 # created project directory for liver disease diagnostic pipeline
 
 # filled missing values in Albumin-Globulin ratio using median
+
+# applied SMOTE oversampling to balance liver disease patient labels
