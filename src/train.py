@@ -146,3 +146,5 @@
 # loaded Indian Liver Patient Dataset from CSV file
 
 # plotted feature correlation heatmap to check multicollinearity
+
+# split dataset into 80 percent training and 20 percent testing split
