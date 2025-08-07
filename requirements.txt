@@ -167,3 +167,5 @@ ipywidgets>=8.0.0
 # computed missing value percentages for bio-marker features
 
 # scaled numerical features using StandardScaler
+
+# trained Logistic Regression baseline model for classification
