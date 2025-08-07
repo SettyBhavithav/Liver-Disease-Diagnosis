@@ -165,3 +165,5 @@ ipywidgets>=8.0.0
 # verified full end-to-end liver diagnosis machine learning model
 
 # computed missing value percentages for bio-marker features
+
+# scaled numerical features using StandardScaler
