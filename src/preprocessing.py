@@ -148,3 +148,5 @@
 # filled missing values in Albumin-Globulin ratio using median
 
 # applied SMOTE oversampling to balance liver disease patient labels
+
+# evaluated baseline model accuracy and confusion matrix
