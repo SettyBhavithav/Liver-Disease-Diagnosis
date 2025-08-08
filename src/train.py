@@ -148,3 +148,5 @@
 # plotted feature correlation heatmap to check multicollinearity
 
 # split dataset into 80 percent training and 20 percent testing split
+
+# trained Random Forest classifier with 100 decision trees
