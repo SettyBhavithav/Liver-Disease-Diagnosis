@@ -150,3 +150,5 @@
 # split dataset into 80 percent training and 20 percent testing split
 
 # trained Random Forest classifier with 100 decision trees
+
+# plotted ROC curves comparing Logistic Regression Random Forest and XGBoost
