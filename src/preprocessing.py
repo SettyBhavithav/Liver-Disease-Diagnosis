@@ -150,3 +150,5 @@
 # applied SMOTE oversampling to balance liver disease patient labels
 
 # evaluated baseline model accuracy and confusion matrix
+
+# trained XGBoost gradient boosting model with hyperparameter tuning
