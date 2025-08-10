@@ -152,3 +152,5 @@
 # evaluated baseline model accuracy and confusion matrix
 
 # trained XGBoost gradient boosting model with hyperparameter tuning
+
+# added cross validation 5 fold evaluation loop
