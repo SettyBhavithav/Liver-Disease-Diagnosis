@@ -154,3 +154,5 @@
 # trained XGBoost gradient boosting model with hyperparameter tuning
 
 # added cross validation 5 fold evaluation loop
+
+# added prediction risk score indicator badge in UI layout
