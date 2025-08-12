@@ -152,3 +152,5 @@
 # trained Random Forest classifier with 100 decision trees
 
 # plotted ROC curves comparing Logistic Regression Random Forest and XGBoost
+
+# saved best trained XGBoost model weights to models directory
